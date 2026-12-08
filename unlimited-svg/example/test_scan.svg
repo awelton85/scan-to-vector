@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0.000 118.154 1024.000 787.692" width="2600" height="2000" preserveAspectRatio="none">
+  <defs>
+    <pattern id="paper" width="42" height="42" patternUnits="userSpaceOnUse" x="0" y="118">
+      <path d="M5 8H6M20 5H21M34 15H35M11 25H12M27 33H28M39 39H40M3 38H4M19 20H20" fill="none" stroke="#777" stroke-width="1" opacity="0.22"/>
+    </pattern>
+  </defs>
+  <g id="page-background">
+    <path fill="#fff" d="M0 118H1024V906H0Z"/>
+    <path fill="url(#paper)" d="M0 118H1024V906H0Z"/>
+  </g>
+  <g id="front-profile" fill="none" stroke="#292929" stroke-width="2" stroke-linejoin="round">
+    <path d="M116 700 120 324C210 214 350 150 495 150 648 150 789 214 877 344L873 725Z"/>
+  </g>
+  <g id="dimension-lines" fill="none" stroke="#555" stroke-width="1">
+    <path d="M42 337 105 338M56 338 54 516M54 537 52 720M36 715 100 716"/>
+    <path d="M115 730 115 792M871 737 871 804M115 779 478 783M508 784 871 789"/>
+  </g>
+  <g id="hole" fill="none" stroke="#292929" stroke-width="2">
+    <path d="M543 531C543 556 523 576 498 576 472 576 449 556 449 531 449 505 470 484 496 484 522 484 543 505 543 531Z"/>
+  </g>
+  <g id="labels" fill="#292929" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400">
+    <text x="638" y="250">R30"</text>
+    <text x="42" y="534">24"</text>
+    <text x="470" y="600">6" DIA</text>
+    <text x="480" y="791">48"</text>
+    <text x="459" y="870">ELEV. A</text>
+  </g>
+</svg>

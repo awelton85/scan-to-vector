@@ -1,0 +1,5 @@
+venv/
+__pycache__/
+unlimited-svg/model/
+unlimited-svg/out/
+*.zip
